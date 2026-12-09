@@ -360,10 +360,12 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .nav-links a{padding:8px 0;transition:color .2s}
 .nav-links a:hover{color:var(--brand)}
 .nav-actions{display:flex;align-items:center;gap:8px}
-.nav-actions .login{display:none;font-size:14.5px;font-weight:500;color:var(--ink-2);padding:10px 14px;border-radius:999px}
+.nav-actions .login{display:inline-flex;font-size:14.5px;font-weight:600;color:var(--ink-2);padding:10px 12px;border-radius:999px;white-space:nowrap}
+.nav-actions .lbl-short{display:none}
+@media(max-width:479px){.nav-in{gap:8px}.nav-actions{gap:4px}.nav-actions .login{padding:8px 10px}.nav-actions .btn{padding:0 14px}.nav-actions .lbl-long{display:none}.nav-actions .lbl-short{display:inline}}
 .nav-actions .login:hover{background:var(--soft)}
 .nav-actions .btn{min-height:40px;padding:0 16px;font-size:14px}
-@media(min-width:900px){.nav-links{display:flex}.nav-actions .login{display:inline-flex}}
+@media(min-width:900px){.nav-links{display:flex}}
 
 /* ---------- Hero ---------- */
 .hero{position:relative;padding:72px 0 0;text-align:center;overflow:hidden}
@@ -870,7 +872,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
     </nav>
     <div class="nav-actions">
       <a class="login" href="https://app.clinike.com.br/login">Entrar</a>
-      <a class="btn btn-primary" href="https://wa.me/5534991805722?text=Ol%C3%A1%21+Gostaria+de+saber+mais+sobre+o+Clinike+e+conhecer+os+planos+dispon%C3%ADveis+%F0%9F%98%8A" target="_blank" rel="noopener">Falar com especialista</a>
+      <a class="btn btn-primary" href="https://wa.me/5534991805722?text=Ol%C3%A1%21+Gostaria+de+saber+mais+sobre+o+Clinike+e+conhecer+os+planos+dispon%C3%ADveis+%F0%9F%98%8A" target="_blank" rel="noopener"><span class="lbl-long">Falar com especialista</span><span class="lbl-short">Fale conosco</span></a>
     </div>
   </div>
 </header>

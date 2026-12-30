@@ -67,7 +67,8 @@
    },
    "sameAs": [
     "https://www.instagram.com/useclinike",
-    "https://apps.apple.com/br/app/clinike/id6777222129"
+    "https://apps.apple.com/br/app/clinike/id6777222129",
+    "https://play.google.com/store/apps/details?id=com.clinike.app&hl=pt_BR"
    ]
   },
   {
@@ -87,7 +88,7 @@
    "url": "https://www.clinike.com.br/",
    "applicationCategory": "BusinessApplication",
    "applicationSubCategory": "Software de gestão para clínicas de estética",
-   "operatingSystem": "Web, iOS",
+   "operatingSystem": "Web, iOS, Android",
    "inLanguage": "pt-BR",
    "description": "Agenda com confirmação automática pelo WhatsApp, prontuário eletrônico com IA, anamneses e assinatura digital, financeiro e DRE, CRM Kanban, WhatsApp integrado, estoque, nota fiscal (adicional), 9 automações e a Eva, IA que atende pacientes 24h no WhatsApp. Teste grátis de 7 dias, liberado após uma apresentação ao vivo.",
    "featureList": [
@@ -222,7 +223,7 @@
      "name": "Preciso instalar alguma coisa?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Não. O Clinike é 100% na nuvem: funciona no computador, tablet e celular. Também tem app na App Store."
+      "text": "Não. O Clinike é 100% na nuvem: funciona no computador, tablet e celular. Também tem app na App Store e no Google Play."
      }
     },
     {
@@ -778,7 +779,8 @@ section{position:relative}
 .app-box{border-radius:24px;background:rgba(255,255,255,.04);border:1px solid var(--night-line);padding:28px}
 .app-box b{font-family:'Sora',sans-serif;font-size:20px;letter-spacing:-.02em;display:block}
 .app-box p{font-size:15px;margin-top:8px}
-.appstore{display:inline-flex;align-items:center;gap:10px;margin-top:20px;background:#fff;color:#000;border-radius:12px;padding:8px 18px 8px 14px;transition:transform .2s var(--ease)}
+.stores{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.appstore{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#000;border-radius:12px;padding:8px 18px 8px 14px;transition:transform .2s var(--ease)}
 .appstore:hover{transform:translateY(-2px)}
 .appstore svg{width:24px;height:24px}
 .appstore small{display:block;font-size:10.5px;line-height:1.1}
@@ -856,6 +858,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
   <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
   <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41"/></symbol>
   <symbol id="i-apple" viewBox="0 0 24 24"><path d="M12.15 6.9c-.95 0-2.42-1.08-3.96-1.04-2.04.03-3.91 1.18-4.96 3.01-2.12 3.68-.55 9.1 1.52 12.09 1.01 1.45 2.2 3.09 3.79 3.04 1.52-.07 2.09-.99 3.93-.99 1.83 0 2.35.99 3.96.95 1.64-.03 2.68-1.48 3.68-2.95 1.16-1.69 1.64-3.33 1.66-3.42-.04-.01-3.18-1.22-3.22-4.86-.03-3.04 2.48-4.49 2.6-4.56-1.43-2.09-3.62-2.32-4.39-2.38-2-.16-3.68 1.09-4.61 1.09zm3.38-3.07c.84-1.01 1.4-2.43 1.25-3.83-1.21.05-2.66.8-3.53 1.82-.78.9-1.46 2.34-1.27 3.71 1.34.1 2.71-.69 3.56-1.7"/></symbol>
+<symbol id="i-gplay" viewBox="0 0 512 512"><path fill="#4285F4" d="M47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0z"/><path fill="#EA4335" d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1z"/><path fill="#FBBC04" d="M472.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8z"/><path fill="#34A853" d="M104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></symbol>
   <symbol id="logo" viewBox="0 0 38 38"><rect width="38" height="38" rx="11" fill="url(#lg)"/><rect x="16" y="9" width="6" height="20" rx="3" fill="#fff"/><rect x="9" y="16" width="20" height="6" rx="3" fill="#fff" opacity=".9"/><circle cx="28" cy="10" r="3" fill="#F9A8D4"/></symbol>
   <defs><linearGradient id="lg" x1="0" y1="0" x2="38" y2="38" gradientUnits="userSpaceOnUse"><stop stop-color="#7C3AED"/><stop offset=".5" stop-color="#9333EA"/><stop offset="1" stop-color="#EC4899"/></linearGradient></defs>
 </svg>
@@ -1359,7 +1362,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
       <details><summary>A Eva já está disponível?<span class="pm" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Sim! A Eva já está disponível para contratação. Você pode contratar só a Eva (R$ 699/mês), conectada ao seu sistema atual, ou levar o Combo Completo — Profissional + Eva por R$ 899/mês.</p></details>
       <details><summary>Tem teste grátis?<span class="pm" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Sim, 7 dias grátis. Primeiro fazemos uma apresentação ao vivo para mostrar como usar o Clinike na rotina da sua clínica; em seguida, nossa equipe libera o seu acesso para você testar com calma, sem compromisso.</p></details>
       <details><summary>Minha equipe vai demorar pra aprender?<span class="pm" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>A maioria das clínicas começa a usar no mesmo dia. Cada profissional vê só o que é do seu papel (recepção, profissional, gestão) e o sistema tem tutorial guiado nos primeiros acessos. Além disso, fazemos um treinamento ao vivo com a sua equipe e o suporte é humano, direto no WhatsApp.</p></details>
-      <details><summary>Preciso instalar alguma coisa?<span class="pm" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Não. O Clinike é 100% na nuvem: funciona no computador, tablet e celular. Também tem app na App Store.</p></details>
+      <details><summary>Preciso instalar alguma coisa?<span class="pm" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Não. O Clinike é 100% na nuvem: funciona no computador, tablet e celular. Também tem app na App Store e no Google Play.</p></details>
       <details><summary>Como funciona a integração com WhatsApp?<span class="pm" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Você conecta o WhatsApp da clínica por QR Code no painel. As conversas aparecem dentro do Clinike e você envia texto, áudio, imagem e documentos direto do sistema. Com a Eva ativa, ela responde automaticamente.</p></details>
       <details><summary>As mensagens automáticas podem ser personalizadas?<span class="pm" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Todas. Cada mensagem usa campos dinâmicos (nome, procedimento, horário…) e você edita texto, tom e assinatura quando quiser, sem precisar de programador.</p></details>
       <details><summary>O Clinike emite nota fiscal?<span class="pm" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Sim, com o adicional de Nota Fiscal (R$ 89,90/mês, em qualquer plano): NFS-e para procedimentos e NF-e para produtos, direto do financeiro. Você precisa de CNPJ, inscrição municipal e certificado digital A1 — nossa equipe confirma se sua prefeitura é integrada e faz a configuração com você.</p></details>
@@ -1385,10 +1388,16 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
       <div class="app-box">
         <b>Sua clínica no bolso.</b>
         <p>Agenda, pacientes e financeiro no celular, com notificações em tempo real.</p>
-        <a class="appstore" href="https://apps.apple.com/br/app/clinike/id6777222129" target="_blank" rel="noopener" aria-label="Baixar o Clinike na App Store">
-          <svg class="ico-fill" aria-hidden="true"><use href="#i-apple"/></svg>
-          <span><small>Baixar na</small><b>App Store</b></span>
-        </a>
+        <div class="stores">
+          <a class="appstore" href="https://apps.apple.com/br/app/clinike/id6777222129" target="_blank" rel="noopener" aria-label="Baixar o Clinike na App Store">
+            <svg class="ico-fill" aria-hidden="true"><use href="#i-apple"/></svg>
+            <span><small>Baixar na</small><b>App Store</b></span>
+          </a>
+          <a class="appstore" href="https://play.google.com/store/apps/details?id=com.clinike.app&amp;hl=pt_BR" target="_blank" rel="noopener" aria-label="Baixar o Clinike no Google Play">
+            <svg aria-hidden="true"><use href="#i-gplay"/></svg>
+            <span><small>Baixar no</small><b>Google Play</b></span>
+          </a>
+        </div>
       </div>
     </div>
   </div>
@@ -1406,7 +1415,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
       <div class="foot-cols">
         <div><h4>Produto</h4><ul><li><a href="#produto">Recursos</a></li><li><a href="#eva">Eva</a></li><li><a href="#automacoes">Automações</a></li><li><a href="#planos">Planos</a></li></ul></div>
         <div><h4>Suporte</h4><ul><li><a href="https://wa.me/5534991805722" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://app.clinike.com.br/login">Já sou cliente</a></li><li><a href="#faq">Dúvidas</a></li></ul></div>
-        <div><h4>Clinike</h4><ul><li><a href="https://www.instagram.com/useclinike" target="_blank" rel="noopener">Instagram</a></li><li><a href="/privacidade.html">Privacidade</a></li><li><a href="https://apps.apple.com/br/app/clinike/id6777222129" target="_blank" rel="noopener">App iOS</a></li></ul></div>
+        <div><h4>Clinike</h4><ul><li><a href="https://www.instagram.com/useclinike" target="_blank" rel="noopener">Instagram</a></li><li><a href="/privacidade.html">Privacidade</a></li><li><a href="https://apps.apple.com/br/app/clinike/id6777222129" target="_blank" rel="noopener">App iOS</a></li><li><a href="https://play.google.com/store/apps/details?id=com.clinike.app&amp;hl=pt_BR" target="_blank" rel="noopener">App Android</a></li></ul></div>
       </div>
     </div>
     <div class="foot-bottom"><span>© 2026 Clinike Soluções Tecnológicas Ltda · CNPJ 69.573.623/0001-50 · Uberlândia/MG</span><span>Feito para clínicas brasileiras.</span></div>
@@ -1439,6 +1448,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
     if(h.includes('wa.me/')) ev('WhatsApp',{local:onde(a),botao:qual(a)});
     else if(h.includes('app.clinike.com.br')) ev('Entrar no sistema',{local:onde(a)});
     else if(h.includes('apps.apple.com')) ev('App Store',{local:onde(a)});
+    else if(h.includes('play.google.com')) ev('Google Play',{local:onde(a)});
     else if(h.includes('instagram.com')) ev('Instagram',{local:onde(a)});
     else if(h==='#planos') ev('Ver planos',{local:onde(a)});
   },{capture:true});

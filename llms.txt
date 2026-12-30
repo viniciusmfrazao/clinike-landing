@@ -13,7 +13,7 @@
 - 9 automações: confirmação D-1, lembrete 2h antes, NPS pós-atendimento, cuidados pós-procedimento, recall de inativas, lista de espera, aniversário, lead vira cliente e relatório semanal
 - Eva: IA que atende pacientes no WhatsApp 24h, entende áudio e imagem, agenda horários e passa para um humano quando necessário
 - Treinamento ao vivo com a equipe Clinike e suporte humano pelo WhatsApp
-- Funciona no computador, tablet e celular; app para iOS na App Store
+- Funciona no computador, tablet e celular; app para iOS na App Store e para Android no Google Play
 
 ## Planos (valores mensais, em reais)
 - Clinike Basic: R$ 159,90 — gestão completa sem automações
@@ -30,5 +30,6 @@
 - [Política de privacidade e termos](https://www.clinike.com.br/privacidade.html)
 - [Instagram @useclinike](https://www.instagram.com/useclinike)
 - [App iOS](https://apps.apple.com/br/app/clinike/id6777222129)
+- [App Android](https://play.google.com/store/apps/details?id=com.clinike.app&hl=pt_BR)
 - Empresa: Clinike Soluções Tecnológicas Ltda — CNPJ 69.573.623/0001-50 — Uberlândia/MG
 - Contato comercial: WhatsApp +55 34 99180-5722 · contato@clinike.com.br
